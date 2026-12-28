@@ -395,3 +395,8 @@ enabled = no
 # conf/threat_intel.conf.
 [threatintelligence]
 enabled = no
+
+[argon_http_contract]
+enabled = no
+binary = /usr/local/bin/argon-http
+policy = /etc/cape/argon-http.json
